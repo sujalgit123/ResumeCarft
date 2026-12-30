@@ -1,0 +1,272 @@
+[
+  {
+    "id": "classic",
+    "name": "The Classic",
+    "group": "simple",
+    "color": "#1a3d38",
+    "font": "serif",
+    "layout": "classic",
+    "desc": "Timeless editorial"
+  },
+  {
+    "id": "modern",
+    "name": "Modern Minimal",
+    "group": "simple",
+    "color": "#174c8a",
+    "font": "sans",
+    "layout": "minimal",
+    "desc": "Clean and direct"
+  },
+  {
+    "id": "executive",
+    "name": "Executive",
+    "group": "simple",
+    "color": "#213547",
+    "font": "serif",
+    "layout": "band",
+    "desc": "Strong leadership"
+  },
+  {
+    "id": "technical",
+    "name": "Technical",
+    "group": "simple",
+    "color": "#303d58",
+    "font": "mono",
+    "layout": "grid",
+    "desc": "Developer focused"
+  },
+  {
+    "id": "graduate",
+    "name": "Graduate",
+    "group": "simple",
+    "color": "#7056a9",
+    "font": "sans",
+    "layout": "left",
+    "desc": "Early career"
+  },
+  {
+    "id": "editorial",
+    "name": "Editorial",
+    "group": "simple",
+    "color": "#9b3a36",
+    "font": "serif",
+    "layout": "center",
+    "desc": "Refined typography"
+  },
+  {
+    "id": "studio",
+    "name": "Studio",
+    "group": "visual",
+    "color": "#aa582e",
+    "font": "sans",
+    "layout": "sidebar",
+    "desc": "Creative profile"
+  },
+  {
+    "id": "architect",
+    "name": "Architect",
+    "group": "visual",
+    "color": "#284956",
+    "font": "sans",
+    "layout": "reverse",
+    "desc": "Structured portfolio"
+  },
+  {
+    "id": "mono",
+    "name": "Mono",
+    "group": "simple",
+    "color": "#222222",
+    "font": "mono",
+    "layout": "minimal",
+    "desc": "Black and white"
+  },
+  {
+    "id": "sage",
+    "name": "Sage",
+    "group": "simple",
+    "color": "#42735f",
+    "font": "serif",
+    "layout": "left",
+    "desc": "Calm and polished"
+  },
+  {
+    "id": "bold",
+    "name": "Bold Statement",
+    "group": "simple",
+    "color": "#17394f",
+    "font": "sans",
+    "layout": "band",
+    "desc": "Distinctive header"
+  },
+  {
+    "id": "precision",
+    "name": "Precision",
+    "group": "simple",
+    "color": "#006b78",
+    "font": "sans",
+    "layout": "grid",
+    "desc": "Detailed, organized"
+  },
+  {
+    "id": "folio",
+    "name": "Folio",
+    "group": "visual",
+    "color": "#67518c",
+    "font": "serif",
+    "layout": "sidebar",
+    "desc": "Two-column creative"
+  },
+  {
+    "id": "nordic",
+    "name": "Nordic",
+    "group": "simple",
+    "color": "#46616f",
+    "font": "sans",
+    "layout": "center",
+    "desc": "Airy and balanced"
+  },
+  {
+    "id": "contrast",
+    "name": "Contrast",
+    "group": "visual",
+    "color": "#342e38",
+    "font": "mono",
+    "layout": "reverse",
+    "desc": "High-contrast design"
+  },
+  {
+    "id": "horizon",
+    "name": "Horizon",
+    "group": "simple",
+    "color": "#175a6f",
+    "font": "sans",
+    "layout": "horizon",
+    "desc": "Split contact header"
+  },
+  {
+    "id": "ledger",
+    "name": "Ledger",
+    "group": "simple",
+    "color": "#583567",
+    "font": "sans",
+    "layout": "ledger",
+    "desc": "Boxed section headers"
+  },
+  {
+    "id": "scholar",
+    "name": "Scholar",
+    "group": "simple",
+    "color": "#78532b",
+    "font": "serif",
+    "layout": "scholar",
+    "desc": "Academic CV style"
+  },
+  {
+    "id": "alpine",
+    "name": "Alpine",
+    "group": "simple",
+    "color": "#286b56",
+    "font": "sans",
+    "layout": "alpine",
+    "desc": "Clean top accent"
+  },
+  {
+    "id": "slate",
+    "name": "Slate",
+    "group": "simple",
+    "color": "#3d4a62",
+    "font": "sans",
+    "layout": "slate",
+    "desc": "Vertical section rules"
+  },
+  {
+    "id": "meridian",
+    "name": "Meridian",
+    "group": "simple",
+    "color": "#842f4e",
+    "font": "serif",
+    "layout": "meridian",
+    "desc": "Centered nameplate"
+  },
+  {
+    "id": "focus",
+    "name": "Focus",
+    "group": "simple",
+    "color": "#2a5d94",
+    "font": "sans",
+    "layout": "focus",
+    "desc": "Compact professional"
+  },
+  {
+    "id": "signature",
+    "name": "Signature",
+    "group": "simple",
+    "color": "#543b31",
+    "font": "serif",
+    "layout": "signature",
+    "desc": "Elegant large type"
+  },
+  {
+    "id": "codepoint",
+    "name": "Codepoint",
+    "group": "simple",
+    "color": "#25654b",
+    "font": "mono",
+    "layout": "codepoint",
+    "desc": "Developer document"
+  },
+  {
+    "id": "mosaic",
+    "name": "Mosaic",
+    "group": "visual",
+    "color": "#5a3f73",
+    "font": "sans",
+    "layout": "sidebar mosaic",
+    "desc": "Bold left sidebar"
+  },
+  {
+    "id": "blueprint",
+    "name": "Blueprint",
+    "group": "visual",
+    "color": "#21446e",
+    "font": "sans",
+    "layout": "reverse blueprint",
+    "desc": "Header and right rail"
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "group": "visual",
+    "color": "#315f57",
+    "font": "serif",
+    "layout": "sidebar aurora",
+    "desc": "Framed left column"
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "group": "visual",
+    "color": "#a04829",
+    "font": "sans",
+    "layout": "reverse signal",
+    "desc": "Accent rail"
+  },
+  {
+    "id": "craft",
+    "name": "Craft",
+    "group": "visual",
+    "color": "#6c5550",
+    "font": "serif",
+    "layout": "sidebar craft",
+    "desc": "Editorial two columns"
+  },
+  {
+    "id": "studio-pro",
+    "name": "Studio Pro",
+    "group": "visual",
+    "color": "#182e3b",
+    "font": "sans",
+    "layout": "reverse studio-pro",
+    "desc": "Dark right column"
+  }
+]
